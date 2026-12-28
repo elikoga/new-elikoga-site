@@ -1,4 +1,4 @@
 {
-  "description": "Zurzeit studiere ich Informatik im Bachelor an der Universität Paderborn.\n\n\nIch arbeite aktuell beim [Flying Circus](https://flyingcircus.io/) und mache dort hauptsächlich [Nix/NixOS](https://nixos.org/) und etwas [Python](https://www.python.org/) Entwicklung.\n\n\nZurzeit baue ich an [Thymis](https://thymis.io/), einer Gerätemanagement-Software für NixOS Geräte.\n\n\nMein Lebenslauf ist verfügbar in [Deutsch](https://cv.eliko.ga/cv/de) und [Englisch](https://cv.eliko.ga/cv/en).",
-  "subtitle": "Ich baue Dinge, schreibe Code und löse Probleme."
+  "subtitle": "NixOS, Python und Infrastruktur",
+  "description": "Bei [Flying Circus](https://flyingcircus.io/) entwickle ich Werkzeuge für Deployments und Infrastruktur für KI-Inferenz auf GPUs. Ich habe [Thymis](https://thymis.io/) mitgegründet, ein Open-Source-Projekt zur Verwaltung von NixOS-Geräten.\n\nIch studiere Informatik an der [Universität Paderborn](https://www.uni-paderborn.de/) und entwickle mit anderen Studierenden den Stundenplaner [Pauline](https://pauline-upb.de/).\n\n[Lebenslauf](#cv)"
 }
