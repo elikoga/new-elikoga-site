@@ -1,9 +1,7 @@
 <script lang="ts">
   import CardPage from '$lib/CardPage.svelte';
   import LanguageDropdown from '$lib/LanguageDropdown.svelte';
-  import CvEnglish from '$lib/CvEnglish.svelte';
-  import CvGerman from '$lib/CvGerman.svelte';
-  import { _, locale } from 'svelte-i18n';
+  import { _ } from 'svelte-i18n';
   let data: CardPageData;
   $: data = {
     title: 'Eli Kogan-Wang // elikoga',
@@ -62,19 +60,7 @@
 
 <div class="language-dropdown"><LanguageDropdown /></div>
 
-<svelte:head>
-  <link rel="stylesheet" href="/cv.css" />
-</svelte:head>
-
-<div class="cv-intro">
-  <CardPage {data} />
-</div>
-
-{#if $locale && $locale.startsWith('de')}
-  <CvGerman />
-{:else}
-  <CvEnglish />
-{/if}
+<CardPage {data} />
 
 <style>
   .language-dropdown {

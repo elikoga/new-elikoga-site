@@ -1,4 +1,4 @@
 {
-  "subtitle": "NixOS, Python and infrastructure engineering",
-  "description": "I develop deployment tools and GPU inference infrastructure at [Flying Circus](https://flyingcircus.io/). I also co-founded [Thymis](https://thymis.io/), an open-source project for managing NixOS devices.\n\nI study computer science at [Paderborn University](https://www.uni-paderborn.de/en/) and help build [Pauline](https://pauline-upb.de/), a timetable planner for students.\n\n[Résumé](#cv)"
+  "subtitle": "I build things, write code and solve problems.",
+  "description": "I'm currently studying computer science at [Paderborn University](https://www.uni-paderborn.de/en/).\n\nI work at [Flying Circus](https://flyingcircus.io/), where I mainly write Nix and Python. Lately I've been working on [Skvaider](https://github.com/flyingcircusio/skvaider), which we use to serve language models.\n\nI'm also one of the people behind [Thymis](https://thymis.io/), for managing NixOS devices, and [Pauline](https://pauline-upb.de/), for figuring out which courses actually fit into your timetable.\n\nMy CV is available in [English](https://cv.eliko.ga/cv/en/) and [German](https://cv.eliko.ga/cv/de/)."
 }

@@ -1,4 +1,4 @@
 {
-  "subtitle": "NixOS, Python und Infrastruktur",
-  "description": "Bei [Flying Circus](https://flyingcircus.io/) entwickle ich Werkzeuge für Deployments und Infrastruktur für KI-Inferenz auf GPUs. Ich habe [Thymis](https://thymis.io/) mitgegründet, ein Open-Source-Projekt zur Verwaltung von NixOS-Geräten.\n\nIch studiere Informatik an der [Universität Paderborn](https://www.uni-paderborn.de/) und entwickle mit anderen Studierenden den Stundenplaner [Pauline](https://pauline-upb.de/).\n\n[Lebenslauf](#cv)"
+  "subtitle": "Ich baue Dinge, schreibe Code und löse Probleme.",
+  "description": "Ich studiere zurzeit Informatik an der [Universität Paderborn](https://www.uni-paderborn.de/).\n\nBeim [Flying Circus](https://flyingcircus.io/) schreibe ich hauptsächlich Nix und Python. In letzter Zeit arbeite ich viel an [Skvaider](https://github.com/flyingcircusio/skvaider). Damit betreiben wir unter anderem Sprachmodelle.\n\nAußerdem entwickle ich mit ein paar anderen Leuten [Thymis](https://thymis.io/), um NixOS-Geräte zu verwalten, und [Pauline](https://pauline-upb.de/), um herauszufinden, welche Veranstaltungen eigentlich zusammen in den Stundenplan passen.\n\nMeinen Lebenslauf gibt es auf [Deutsch](https://cv.eliko.ga/cv/de/) und [Englisch](https://cv.eliko.ga/cv/en/)."
 }
